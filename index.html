@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="timer_favicon.png" type="image/x-icon">
+    <script src="mainv2.js"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="title">
+            <p>
+                TIMER <br><br>
+                A tool that helps regulate your time
+                <br><br>
+                <hr><br>
+                Creator: Qlex <br>
+                Contacts: <a target="_blank" href="https://t.me/gd_4ever">@gd_4ever</a><br>
+                Special thanks to: <a target="_blank" href="https://t.me/teatteaa">@teatteaa</a>
+            </p>
+        </div>
+        <div class="main">
+            <img src="timer_icon.png" alt="">
+            <div class="all">
+                <input type="number" min="0" max="10" placeholder="hours" id="hours">
+                <input type="number" min="0" max="60" placeholder="mins" id="mins">
+                <input type="number" min="0" max="60" placeholder="sec" id="secs">
+            </div>
+            <div class="counter">
+                <p class="pe" id="h">00</p>
+                <p>:</p>
+                <p class="pe" id="m">00</p>
+                <p>:</p>
+                <p class="pe" id="s">00</p>
+            </div>
+            <button id="set">Set</button>
+            <button class="stopbtn1" id="stopbtn" disabled>Stop</button>
+        </div>
+        <div class="saveinfo">
+            <p>Recently set time: <br> (Click for auto time set)</p>
+            <ul id="savetime"></ul>
+            <button class="clrbtn" id="clrbtnfirst">Clear first</button>
+            <button class="clrbtn" id="clrbtnall">Clear all</button>
+        </div>
+    </div>
+</body>
+</html>
